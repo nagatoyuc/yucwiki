@@ -6,7 +6,7 @@
   <link href="http://yuc.wiki/atom.xml" rel="self"/>
   
   <link href="http://yuc.wiki/"/>
-  <updated>2026-12-05T16:14:16.887Z</updated>
+  <updated>2026-12-08T17:26:25.851Z</updated>
   <id>http://yuc.wiki/</id>
   
   <author>
@@ -21,7 +21,7 @@
     <link href="http://yuc.wiki/new/"/>
     <id>http://yuc.wiki/new/</id>
     <published>2015-07-09T16:00:00.000Z</published>
-    <updated>2026-12-05T16:14:16.887Z</updated>
+    <updated>2026-12-08T17:26:25.851Z</updated>
     
     
       
@@ -89,8 +89,8 @@
     <title>長門番堂&lt;br&gt;Yuc&#39;s Anime List</title>
     <link href="http://yuc.wiki/index/"/>
     <id>http://yuc.wiki/index/</id>
-    <published>2026-09-01T16:00:00.000Z</published>
-    <updated>2026-09-01T16:00:00.000Z</updated>
+    <published>2026-12-01T16:00:00.000Z</published>
+    <updated>2026-12-01T16:00:00.000Z</updated>
     
     
       
@@ -114,6 +114,42 @@ table {
     
     
     
+    
+  </entry>
+  
+  <entry>
+    <title>2027年1月新番表</title>
+    <link href="http://yuc.wiki/202701/"/>
+    <id>http://yuc.wiki/202701/</id>
+    <published>2026-11-30T16:00:00.000Z</published>
+    <updated>2026-11-30T16:00:00.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta&gt;
+&lt;title&gt;&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+
+
+
+
+&lt;table border=&quot;1&quot;&gt;&lt;tr&gt;
+&lt;td&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    
+    <category term="2027年1月新番动画" scheme="http://yuc.wiki/tags/2027%E5%B9%B41%E6%9C%88%E6%96%B0%E7%95%AA%E5%8A%A8%E7%94%BB/"/>
     
   </entry>
   
@@ -628,39 +664,6 @@ table {
     
     
     <category term="2023年4月新番动画" scheme="http://yuc.wiki/tags/2023%E5%B9%B44%E6%9C%88%E6%96%B0%E7%95%AA%E5%8A%A8%E7%94%BB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>2023年1月新番表</title>
-    <link href="http://yuc.wiki/202301/"/>
-    <id>http://yuc.wiki/202301/</id>
-    <published>2022-10-31T16:00:00.000Z</published>
-    <updated>2022-12-31T16:00:00.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;head&gt;
-&lt;meta&gt;
-&lt;title&gt;&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-
-&lt;p class=&quot;intro&quot;&gt;
-&lt;b&gt;冬季档&lt;/b&gt; 已确定 &lt;b&gt;&lt;u&gt;62&lt;/u&gt;&lt;/b&gt; 部新番动画&lt;br&gt;
-&lt;font</summary>
-        
-      
-    
-    
-    
-    
-    <category term="2023年1月新番动画" scheme="http://yuc.wiki/tags/2023%E5%B9%B41%E6%9C%88%E6%96%B0%E7%95%AA%E5%8A%A8%E7%94%BB/"/>
     
   </entry>
   
